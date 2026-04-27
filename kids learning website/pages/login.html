@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Login to your BrightMinds account and continue your learning adventure today." />
+  <title>Login – BrightMinds</title>
+  <link rel="stylesheet" href="../cssFile/globalStyles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="../index.html">🌟 BrightMinds</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">☰</button>
+    <ul id="nav-menu">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="services.html">Courses</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="login.html"><button>Login</button></a></li>
+      <li><a href="signup.html"><button class="border-button">Sign Up</button></a></li>
+      <li><button id="theme-toggle" class="tiny-button border-button" aria-label="Toggle dark mode">🌙</button></li>
+    </ul>
+  </nav>
+
+  <!-- LOGIN FORM -->
+  <div class="form-container">
+    <form id="login-form" action="#" method="post" novalidate>
+
+      <div style="text-align:center; margin-bottom:28px;">
+        <span style="font-size:3rem;">👋</span>
+        <h2 style="margin-top:8px;">Welcome Back!</h2>
+        <p>Log in to continue your adventure.</p>
+      </div>
+
+      <div>
+        <label for="login-email">Email Address</label>
+        <input type="email" id="login-email" name="email" placeholder="you@example.com" required />
+      </div>
+
+      <div>
+        <label for="login-password">Password</label>
+        <input type="password" id="login-password" name="password" placeholder="Enter your password" required />
+      </div>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px;">
+        <label style="display:flex; align-items:center; gap:8px; font-size:0.9rem; cursor:pointer; margin:0;">
+          <input type="checkbox" id="remember-me" name="remember" style="width:auto;" />
+          Remember me
+        </label>
+        <a href="#" style="font-size:0.88rem; color: var(--brand-primary-color); font-weight:700;">Forgot Password?</a>
+      </div>
+
+      <div style="margin-bottom:0;">
+        <button type="submit" style="width:100%;" class="lg-button">Login 🚀</button>
+      </div>
+
+      <div style="text-align:center; margin-top:24px;">
+        <p style="margin:0; font-size:0.92rem;">
+          Don't have an account?
+          <a href="signup.html" style="color: var(--brand-primary-color); font-weight:700;">Sign Up Free</a>
+        </p>
+      </div>
+
+      <div style="text-align:center; margin-top:16px;">
+        <p style="font-size:0.8rem; color: var(--text-muted-color); margin:0;">
+          By logging in you agree to our
+          <a href="#" style="color: var(--brand-primary-color);">Terms</a> &
+          <a href="#" style="color: var(--brand-primary-color);">Privacy Policy</a>
+        </p>
+      </div>
+
+    </form>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div>
+        <h1>🌟 BrightMinds</h1>
+        <p>Making learning joyful for every child, everywhere.</p>
+      </div>
+      <div>
+        <h2>Quick Links</h2>
+        <a href="../index.html">Home</a>
+        <a href="services.html">Courses</a>
+        <a href="signup.html">Sign Up</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 BrightMinds. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../jsFile/jsFunctions.js"></script>
+</body>
+</html>

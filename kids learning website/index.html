@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BrightMinds – A fun, colorful educational website for children. Explore lessons, activities, and learning modules in Math, Science, English, and more." />
+  <title>BrightMinds – Where Kids Love to Learn!</title>
+  <link rel="stylesheet" href="cssFile/globalStyles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════════ -->
+  <nav>
+    <a href="index.html">🌟 BrightMinds</a>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">☰</button>
+
+    <ul id="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li class="dropdown">
+        <a href="pages/subjects.html">Subjects ▾</a>
+        <div class="dropdown-menu">
+          <a href="pages/subjects.html#mathematics">Mathematics</a>
+          <a href="pages/subjects.html#science">Science</a>
+          <a href="pages/subjects.html#english">English</a>
+          <a href="pages/subjects.html#art">Art &amp; Craft</a>
+          <a href="pages/subjects.html#geography">Geography</a>
+        </div>
+      </li>
+      <li><a href="pages/services.html">Courses</a></li>
+      <li><a href="pages/dashboard.html">Dashboard</a></li>
+      <li><a href="pages/login.html"><button>Login</button></a></li>
+      <li><a href="pages/signup.html"><button class="border-button">Sign Up</button></a></li>
+      <li>
+        <button id="theme-toggle" class="tiny-button border-button" aria-label="Toggle dark mode">🌙</button>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════════════ -->
+  <section class="hero">
+    <div>
+      <h1>Learning is an <span style="color: var(--brand-primary-color);">Adventure!</span> 🚀</h1>
+      <p style="font-size: 1.15rem;">BrightMinds makes education fun for kids aged 5–14. Explore colorful lessons, earn stars, and grow your superpowers every day!</p>
+      <div class="hero-actions">
+        <a href="pages/signup.html" class="link-button lg-button">Start for Free 🎉</a>
+        <a href="pages/services.html" class="link-button" style="background: var(--brand-secondary-color);">Browse Courses</a>
+      </div>
+    </div>
+    <div style="display:flex; justify-content:center;">
+      <img src="sources/image1.png" alt="Happy kids learning together" />
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       WHY BRIGHTMINDS — Feature Cards
+  ═══════════════════════════════════════════════ -->
+  <div class="section-alt">
+    <div>
+      <div class="section-heading">
+        <h2>Why Choose <span style="color: var(--brand-primary-color);">BrightMinds?</span></h2>
+        <p>We believe every child is a genius waiting to shine. Here's how we help!</p>
+      </div>
+      <div class="card-container">
+        <div class="card">
+          <span class="card-icon">🎮</span>
+          <h3>Interactive Games</h3>
+          <p>Learn through play! Our gamified lessons keep kids engaged and excited to come back for more.</p>
+          <a href="pages/services.html">Explore →</a>
+        </div>
+        <div class="card">
+          <span class="card-icon">🏆</span>
+          <h3>Earn Rewards</h3>
+          <p>Complete lessons to earn stars, badges, and certificates. Progress feels amazing!</p>
+          <a href="pages/signup.html">Get Started →</a>
+        </div>
+        <div class="card">
+          <span class="card-icon">👨‍👩‍👧</span>
+          <h3>Parent Dashboard</h3>
+          <p>Track your child's progress, activity history, and achievements from one place.</p>
+          <a href="pages/dashboard.html">View Demo →</a>
+        </div>
+        <div class="card">
+          <span class="card-icon">📱</span>
+          <h3>Works Everywhere</h3>
+          <p>Access lessons on any device — tablet, phone, or computer. Learn anytime, anywhere!</p>
+          <a href="pages/services.html">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════
+       SUBJECTS SECTION
+  ═══════════════════════════════════════════════ -->
+  <section class="section">
+    <div class="section-heading">
+      <h2>Explore <span style="color: var(--brand-secondary-color);">Subjects</span></h2>
+      <p>From numbers to nature — we've got all the fun learning covered!</p>
+    </div>
+    <div style="display:flex; justify-content:center; margin-bottom:32px;">
+      <img src="sources/image3.png" alt="Educational subjects illustration" style="max-width:680px; width:100%; border-radius: var(--radius-lg);" />
+    </div>
+    <div class="card-container">
+      <div class="card" style="border-top: 4px solid #FF6B35;">
+        <span class="card-icon">➕</span>
+        <h3>Mathematics</h3>
+        <p>Numbers, shapes, and puzzles. Build a strong foundation from counting to algebra!</p>
+        <a href="pages/services.html">Start Learning →</a>
+      </div>
+      <div class="card" style="border-top: 4px solid #4ECDC4;">
+        <span class="card-icon">🔬</span>
+        <h3>Science</h3>
+        <p>Explore the world! Animals, plants, weather, and simple experiments for curious minds.</p>
+        <a href="pages/services.html">Start Learning →</a>
+      </div>
+      <div class="card" style="border-top: 4px solid #FFE66D;">
+        <span class="card-icon">📖</span>
+        <h3>English</h3>
+        <p>Reading, writing, spelling, and storytelling. Build language skills that last a lifetime.</p>
+        <a href="pages/services.html">Start Learning →</a>
+      </div>
+      <div class="card" style="border-top: 4px solid #FF8B94;">
+        <span class="card-icon">🎨</span>
+        <h3>Art & Craft</h3>
+        <p>Unleash creativity! Drawing, coloring, and fun DIY projects that spark imagination.</p>
+        <a href="pages/services.html">Start Learning →</a>
+      </div>
+      <div class="card" style="border-top: 4px solid #A8E6CF;">
+        <span class="card-icon">🌍</span>
+        <h3>Geography</h3>
+        <p>Maps, countries, cultures, and nature. Discover the amazing world we live in!</p>
+        <a href="pages/services.html">Start Learning →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       INTERACTIVE ACTIVITIES SECTION
+  ═══════════════════════════════════════════════ -->
+  <div class="section-alt">
+    <div style="display:flex; align-items:center; gap:48px; flex-wrap:wrap;">
+      <div style="flex:1; min-width:260px; display:flex; justify-content:center;">
+        <img src="sources/image2.png" alt="Kids doing interactive activities" style="max-width:380px; width:100%; border-radius: var(--radius-lg);" />
+      </div>
+      <div style="flex:1; min-width:260px;">
+        <h2>Fun <span style="color: var(--brand-primary-color);">Interactive Activities</span></h2>
+        <p style="font-size:1.05rem;">Our activities are designed by education experts to make learning irresistible. Kids don't just watch — they do, explore, and discover!</p>
+        <ul style="color: var(--text-secondary-color); padding-left:20px; line-height:2.2;">
+          <li>✅ Quizzes and mini-games</li>
+          <li>✅ Drag-and-drop exercises</li>
+          <li>✅ Animated story lessons</li>
+          <li>✅ Live practice worksheets</li>
+        </ul>
+        <div style="margin-top:20px;">
+          <a href="pages/signup.html" class="link-button">Try for Free 🎮</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════
+       TESTIMONIALS
+  ═══════════════════════════════════════════════ -->
+  <section class="section">
+    <div class="section-heading">
+      <h2>What <span style="color: var(--brand-primary-color);">Parents</span> Say 💬</h2>
+      <p>Thousands of families trust BrightMinds for their children's education.</p>
+    </div>
+    <div class="card-container">
+      <div class="card" style="background: linear-gradient(135deg, #FFF9F0, #FFE8D6);">
+        <span style="font-size:1.8rem;">⭐⭐⭐⭐⭐</span>
+        <p style="margin-top:12px; color: var(--text-primary-color); font-style:italic;">"My daughter went from dreading math to asking for more lessons every evening. BrightMinds is magical!"</p>
+        <h4 style="margin-top:12px;">— Sarah M., Mom of 8-year-old</h4>
+      </div>
+      <div class="card" style="background: linear-gradient(135deg, #F0FFFE, #D6F5F3);">
+        <span style="font-size:1.8rem;">⭐⭐⭐⭐⭐</span>
+        <p style="margin-top:12px; color: var(--text-primary-color); font-style:italic;">"The progress dashboard makes it easy for me to see exactly what my son is learning and where he needs help."</p>
+        <h4 style="margin-top:12px;">— James K., Dad of 10-year-old</h4>
+      </div>
+      <div class="card" style="background: linear-gradient(135deg, #FFFEF0, #FFF8C6);">
+        <span style="font-size:1.8rem;">⭐⭐⭐⭐⭐</span>
+        <p style="margin-top:12px; color: var(--text-primary-color); font-style:italic;">"As a teacher, I recommend BrightMinds to every parent. The curriculum is excellent and incredibly fun!"</p>
+        <h4 style="margin-top:12px;">— Ms. Priya L., Primary School Teacher</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       CTA BANNER
+  ═══════════════════════════════════════════════ -->
+  <div style="background: linear-gradient(135deg, var(--brand-primary-color), var(--brand-accent-color)); padding: 64px 36px; text-align:center;">
+    <h2 style="color:#fff; font-size:2rem;">Ready to Start the <span style="color: var(--brand-third-color);">Adventure?</span> 🌟</h2>
+    <p style="color:rgba(255,255,255,0.9); font-size:1.1rem; max-width:520px; margin: 0 auto 28px;">Join over 50,000 young learners who are growing smarter every day with BrightMinds!</p>
+    <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
+      <a href="pages/signup.html" class="link-button" style="background:#fff; color: var(--brand-primary-color); font-size:1.1rem; padding:14px 36px;">Create Free Account 🚀</a>
+      <a href="pages/login.html" class="link-button" style="background:transparent; border:2px solid #fff; color:#fff; font-size:1.1rem; padding:12px 36px;">Log In</a>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-container">
+      <div>
+        <h1>🌟 BrightMinds</h1>
+        <p>Making learning joyful for every child, everywhere. Fun lessons. Real results.</p>
+      </div>
+      <div>
+        <h2>Subjects</h2>
+        <a href="pages/services.html">Mathematics</a>
+        <a href="pages/services.html">Science</a>
+        <a href="pages/services.html">English</a>
+        <a href="pages/services.html">Art & Craft</a>
+        <a href="pages/services.html">Geography</a>
+      </div>
+      <div>
+        <h2>Account</h2>
+        <a href="pages/login.html">Login</a>
+        <a href="pages/signup.html">Sign Up</a>
+        <a href="pages/dashboard.html">Dashboard</a>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <a href="#">About Us</a>
+        <a href="#">Blog</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 BrightMinds. All rights reserved. Made with ❤️ for curious kids.</p>
+    </div>
+  </footer>
+
+  <script src="jsFile/jsFunctions.js"></script>
+</body>
+</html>

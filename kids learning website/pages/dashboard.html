@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BrightMinds Student Dashboard – Track your progress, lessons, and achievements." />
+  <title>Dashboard – BrightMinds</title>
+  <link rel="stylesheet" href="../cssFile/globalStyles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="../index.html">🌟 BrightMinds</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">☰</button>
+    <ul id="nav-menu">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="services.html">Courses</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="login.html"><button>Login</button></a></li>
+      <li><button id="theme-toggle" class="tiny-button border-button">🌙</button></li>
+    </ul>
+  </nav>
+
+  <div class="page">
+
+    <!-- WELCOME BANNER -->
+    <div style="background:linear-gradient(135deg,var(--brand-primary-color),var(--brand-accent-color)); border-radius:var(--radius-lg); padding:32px 36px; margin-bottom:36px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:20px;">
+      <div>
+        <h1 style="color:#fff; font-size:1.9rem; margin-bottom:6px;">Welcome back, Alex! 👋</h1>
+        <p style="color:rgba(255,255,255,0.9); margin:0;">You're on a 🔥 7-day streak! Keep it up, Champion!</p>
+      </div>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <a href="services.html" class="link-button" style="background:#fff; color:var(--brand-primary-color);">Browse Lessons</a>
+        <a href="#activity-table" class="link-button" style="background:transparent; border:2px solid #fff; color:#fff;">My Activity</a>
+      </div>
+    </div>
+
+    <!-- STAT CARDS -->
+    <h2 style="margin-bottom:20px;">My Progress 📊</h2>
+    <div class="card-container" style="justify-content:flex-start;">
+      <div class="stat-card" style="border-top:4px solid var(--brand-primary-color);">
+        <span style="font-size:2.2rem;">📚</span>
+        <h3 style="font-size:2rem; margin:8px 0 4px; color:var(--brand-primary-color);">42</h3>
+        <p style="font-size:0.85rem; margin:0;">Lessons Completed</p>
+      </div>
+      <div class="stat-card" style="border-top:4px solid var(--brand-third-color);">
+        <span style="font-size:2.2rem;">⭐</span>
+        <h3 style="font-size:2rem; margin:8px 0 4px; color:#E17000;">380</h3>
+        <p style="font-size:0.85rem; margin:0;">Stars Earned</p>
+      </div>
+      <div class="stat-card" style="border-top:4px solid var(--brand-secondary-color);">
+        <span style="font-size:2.2rem;">🔥</span>
+        <h3 style="font-size:2rem; margin:8px 0 4px; color:var(--brand-secondary-color);">7</h3>
+        <p style="font-size:0.85rem; margin:0;">Day Streak</p>
+      </div>
+      <div class="stat-card" style="border-top:4px solid var(--brand-accent-color);">
+        <span style="font-size:2.2rem;">🏆</span>
+        <h3 style="font-size:2rem; margin:8px 0 4px; color:var(--brand-accent-color);">5</h3>
+        <p style="font-size:0.85rem; margin:0;">Badges Earned</p>
+      </div>
+      <div class="stat-card" style="border-top:4px solid #A8E6CF;">
+        <span style="font-size:2.2rem;">✅</span>
+        <h3 style="font-size:2rem; margin:8px 0 4px; color:#27AE60;">88%</h3>
+        <p style="font-size:0.85rem; margin:0;">Quiz Accuracy</p>
+      </div>
+    </div>
+
+    <!-- RECENT ACTIVITY TABLE -->
+    <h2 id="activity-table" style="margin:36px 0 8px;">Recent Activity 📋</h2>
+    <div class="table-container">
+      <table style="min-width:560px; max-width:100%;">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Lesson</th>
+            <th>Subject</th>
+            <th>Date</th>
+            <th>Score</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Addition &amp; Subtraction</td>
+            <td>Mathematics</td>
+            <td>Apr 26, 2025</td>
+            <td>95%</td>
+            <td><span class="badge" style="background:#D4EDDA; color:#155724;">✅ Done</span></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>The Water Cycle</td>
+            <td>Science</td>
+            <td>Apr 25, 2025</td>
+            <td>88%</td>
+            <td><span class="badge" style="background:#D4EDDA; color:#155724;">✅ Done</span></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Nouns &amp; Verbs</td>
+            <td>English</td>
+            <td>Apr 24, 2025</td>
+            <td>72%</td>
+            <td><span class="badge" style="background:#FFF3CD; color:#856404;">⏳ Review</span></td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Continents &amp; Oceans</td>
+            <td>Geography</td>
+            <td>Apr 23, 2025</td>
+            <td>100%</td>
+            <td><span class="badge" style="background:#D4EDDA; color:#155724;">✅ Done</span></td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>Multiplication Tables</td>
+            <td>Mathematics</td>
+            <td>Apr 22, 2025</td>
+            <td>80%</td>
+            <td><span class="badge" style="background:#D4EDDA; color:#155724;">✅ Done</span></td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>Plant Life Cycle</td>
+            <td>Science</td>
+            <td>Apr 21, 2025</td>
+            <td>—</td>
+            <td><span class="badge" style="background:#F8D7DA; color:#721C24;">🔒 Locked</span></td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td>Colour Theory</td>
+            <td>Art &amp; Craft</td>
+            <td>Apr 20, 2025</td>
+            <td>92%</td>
+            <td><span class="badge" style="background:#D4EDDA; color:#155724;">✅ Done</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- RECOMMENDED LESSONS -->
+    <h2 style="margin:44px 0 8px;">Recommended for You 💡</h2>
+    <div class="card-container" style="justify-content:flex-start;">
+      <div class="card" style="border-left:4px solid var(--brand-primary-color);">
+        <span class="card-icon">➕</span>
+        <h3>Fractions Made Easy</h3>
+        <p>Master halves, quarters, and thirds with fun pizza examples!</p>
+        <p style="font-size:0.82rem; color:var(--text-muted-color);">Mathematics · 20 min · ⭐ 30 stars</p>
+        <a href="services.html">Start Lesson →</a>
+      </div>
+      <div class="card" style="border-left:4px solid var(--brand-secondary-color);">
+        <span class="card-icon">🔬</span>
+        <h3>States of Matter</h3>
+        <p>Explore solids, liquids, and gases through cool experiments!</p>
+        <p style="font-size:0.82rem; color:var(--text-muted-color);">Science · 25 min · ⭐ 35 stars</p>
+        <a href="services.html">Start Lesson →</a>
+      </div>
+      <div class="card" style="border-left:4px solid var(--brand-third-color);">
+        <span class="card-icon">📖</span>
+        <h3>Story Writing</h3>
+        <p>Learn to write amazing stories with characters and plot twists!</p>
+        <p style="font-size:0.82rem; color:var(--text-muted-color);">English · 30 min · ⭐ 40 stars</p>
+        <a href="services.html">Start Lesson →</a>
+      </div>
+    </div>
+
+  </div><!-- /.page -->
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div>
+        <h1>🌟 BrightMinds</h1>
+        <p>Making learning joyful for every child, everywhere.</p>
+      </div>
+      <div>
+        <h2>Quick Links</h2>
+        <a href="../index.html">Home</a>
+        <a href="services.html">Courses</a>
+        <a href="login.html">Login</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 BrightMinds. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../jsFile/jsFunctions.js"></script>
+</body>
+</html>

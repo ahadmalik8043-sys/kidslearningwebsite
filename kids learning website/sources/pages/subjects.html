@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore all subjects on BrightMinds – Mathematics, Science, English, Art & Craft, and Geography. Fun lessons for kids aged 5–14." />
+  <title>Subjects – BrightMinds</title>
+  <link rel="stylesheet" href="../cssFile/globalStyles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="../index.html">🌟 BrightMinds</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">☰</button>
+    <ul id="nav-menu">
+      <li><a href="../index.html">Home</a></li>
+      <li class="dropdown">
+        <a href="subjects.html">Subjects ▾</a>
+        <div class="dropdown-menu">
+          <a href="subjects.html#mathematics">Mathematics</a>
+          <a href="subjects.html#science">Science</a>
+          <a href="subjects.html#english">English</a>
+          <a href="subjects.html#art">Art &amp; Craft</a>
+          <a href="subjects.html#geography">Geography</a>
+        </div>
+      </li>
+      <li><a href="services.html">Courses</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="login.html"><button>Login</button></a></li>
+      <li><a href="signup.html"><button class="border-button">Sign Up</button></a></li>
+      <li><button id="theme-toggle" class="tiny-button border-button">🌙</button></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div style="background:linear-gradient(135deg,var(--brand-primary-color),var(--brand-third-color)); padding:52px 36px; text-align:center;">
+    <h1 style="color:#fff; font-size:2.4rem;">Explore All Subjects 📚</h1>
+    <p style="color:rgba(255,255,255,0.92); font-size:1.1rem; max-width:560px; margin:0 auto;">
+      Dive into fun, expert-crafted lessons across 5 exciting subjects. Every lesson earns you stars!
+    </p>
+  </div>
+
+  <!-- SUBJECT FILTER BAR -->
+  <div style="display:flex; justify-content:center; gap:12px; flex-wrap:wrap; padding:28px 20px 8px;">
+    <a href="#mathematics" class="link-button" style="background:var(--brand-primary-color);">➕ Maths</a>
+    <a href="#science"     class="link-button" style="background:var(--brand-secondary-color);">🔬 Science</a>
+    <a href="#english"     class="link-button" style="background:#E1C000; color:#2D3436;">📖 English</a>
+    <a href="#art"         class="link-button" style="background:var(--brand-accent-color);">🎨 Art</a>
+    <a href="#geography"   class="link-button" style="background:#A8E6CF; color:#2D3436;">🌍 Geography</a>
+  </div>
+
+  <!-- ══════════════ MATHEMATICS ══════════════ -->
+  <section class="section" id="mathematics">
+    <div class="section-heading">
+      <h2><span style="color:var(--brand-primary-color);">➕ Mathematics</span></h2>
+      <p>Build rock-solid number skills from counting all the way to algebra — one fun lesson at a time.</p>
+    </div>
+    <div class="card-container">
+      <div class="card">
+        <span class="card-icon">🔢</span>
+        <h3>Counting &amp; Numbers</h3>
+        <p>Learn to count, read, and write numbers up to 1,000 with fun animations.</p>
+        <p style="font-size:0.82rem; color:var(--text-muted-color);">Ages 5–7 · 15 min · ⭐ 20 stars</p>
+        <a href="services.html">Start Lesson →</a>
+      </div>
+      <div class="card">
+        <span class="card-icon">➕</span>
+        <h3>Addition &amp; Subtraction</h3>
+        <p>Master adding and subtracting using pictures, blocks, and number lines.</p>
+        <p style="font-size:0.82rem; color:var(--text-muted-color);">Ages 6–8 · 20 min · ⭐ 25 stars</p>
+        <a href="services.html">Start Lesson →</a>
+      </div>
+      <div class="card">
+        <span class="card-icon">✖️</span>
+        <h3>Multiplication</h3>
+        <p>Times tables made easy with songs, grids, and exciting mini-games!</p>
+        <p style="font-size:0.82rem; color:var(--text-muted-color);">Ages 7–9 · 25 min · ⭐ 30 stars</p>
+        <a href="services.html">Start Lesson →</a>
+      </div>
+      <div class="card">
+        <span class="card-icon">🍕</span>
+        <h3>Fractions</h3>
+        <p>Halves, quarters, and thirds — understood through pizzas and chocolate bars!</p>
+        <p style="font-size:0.82rem; color:var(--text-muted-color);">Ages 8–10 · 20 min · ⭐ 30 stars</p>
+        <a href="services.html">Start Lesson →</a>
+      </div>
+      <div class="card">
+        <span class="card-icon">📐</span>
+        <h3>Shapes &amp; Geometry</h3>
+        <p>2D and 3D shapes, angles, symmetry, and area in a visually rich way.</p>
+        <p style="font-size:0.82rem; color:var(--text-muted-color);">Ages 8–11 · 25 min · ⭐ 35 stars</p>
+        <a href="services.html">Start Lesson →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ SCIENCE ══════════════ -->
+  <div class="section-alt" id="science">
+    <div>
+      <div class="section-heading">
+        <h2><span style="color:var(--brand-secondary-color);">🔬 Science</span></h2>
+        <p>Explore the wonders of the world through experiments, animations, and discovery!</p>
+      </div>
+      <div class="card-container">
+        <div class="card">
+          <span class="card-icon">🌱</span>
+          <h3>Plant Life Cycle</h3>
+          <p>How seeds grow into plants — germination, photosynthesis, and more.</p>
+          <p style="font-size:0.82rem; color:var(--text-muted-color);">Ages 6–8 · 20 min · ⭐ 25 stars</p>
+          <a href="services.html">Start Lesson →</a>
+        </div>
+        <div class="card">
+          <span class="card-icon">💧</span>
+          <h3>The Water Cycle</h3>
+          <p>Evaporation, condensation, and precipitation made easy to understand!</p>
+          <p style="font-size:0.82rem; color:var(--text-muted-color);">Ages 7–9 · 20 min · ⭐ 28 stars</p>
+          <a href="services.html">Start Lesson →</a>
+        </div>
+        <div class="card">
+          <span class="card-icon">🧪</span>
+          <h3>States of Matter</h3>
+          <p>Solids, liquids, and gases — with cool at-home experiments to try!</p>
+          <p style="font-size:0.82rem; color:var(--text-muted-color);">Ages 8–10 · 25 min · ⭐ 35 stars</p>
+          <a href="services.html">Start Lesson →</a>
+        </div>
+        <div class="card">
+          <span class="card-icon">🦁</span>
+          <h3>Animals &amp; Habitats</h3>
+          <p>Discover mammals, reptiles, birds, and where they live on Earth.</p>
+          <p style="font-size:0.82rem; color:var(--text-muted-color);">Ages 6–9 · 20 min · ⭐ 25 stars</p>
+          <a href="services.html">Start Lesson →</a>
+        </div>
+        <div class="card">
+          <span class="card-icon">🚀</span>
+          <h3>Space &amp; Solar System</h3>
+          <p>Planets, stars, the Moon, and the wonders of our galaxy explored!</p>
+          <p style="font-size:0.82rem; color:var(--text-muted-color);">Ages 9–12 · 30 min · ⭐ 40 stars</p>
+          <a href="services.html">Start Lesson →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════ ENGLISH ══════════════ -->
+  <section class="section" id="english">
+    <div class="section-heading">
+      <h2><span style="color:#E1C000;">📖 English</span></h2>
+      <p>Read, write, and communicate with confidence. Build lifelong language skills!</p>
+    </div>
+    <div class="card-container">
+      <div class="card">
+        <span class="card-icon">🔤</span>
+        <h3>Phonics &amp; Alphabet</h3>
+        <p>Letter sounds, blends, and early reading skills for young learners.</p>
+        <p style="font-size:0.82rem; color:var(--text-muted-color);">Ages 5–6 · 15 min · ⭐ 20 stars</p>
+        <a href="services.html">Start Lesson →</a>
+      </div>
+      <div class="card">
+        <span class="card-icon">📝</span>
+        <h3>Nouns &amp; Verbs</h3>
+        <p>Identify people, places, and things — and the actions they do!</p>
+        <p style="font-size:0.82rem; color:var(--text-muted-color);">Ages 7–9 · 20 min · ⭐ 25 stars</p>
+        <a href="services.html">Start Lesson →</a>
+      </div>
+      <div class="card">
+        <span class="card-icon">📚</span>
+        <h3>Reading Comprehension</h3>
+        <p>Fun stories with questions to build understanding and critical thinking.</p>
+        <p style="font-size:0.82rem; color:var(--text-muted-color);">Ages 8–11 · 25 min · ⭐ 30 stars</p>
+        <a href="services.html">Start Lesson →</a>
+      </div>
+      <div class="card">
+        <span class="card-icon">✍️</span>
+        <h3>Creative Writing</h3>
+        <p>Write amazing stories with heroes, adventures, and surprise endings!</p>
+        <p style="font-size:0.82rem; color:var(--text-muted-color);">Ages 9–12 · 30 min · ⭐ 40 stars</p>
+        <a href="services.html">Start Lesson →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ ART & CRAFT ══════════════ -->
+  <div class="section-alt" id="art">
+    <div>
+      <div class="section-heading">
+        <h2><span style="color:var(--brand-accent-color);">🎨 Art &amp; Craft</span></h2>
+        <p>Spark creativity through drawing, painting, and hands-on craft projects.</p>
+      </div>
+      <div class="card-container">
+        <div class="card">
+          <span class="card-icon">✏️</span>
+          <h3>Drawing Basics</h3>
+          <p>Learn to draw animals, faces, and objects step-by-step with easy guides.</p>
+          <p style="font-size:0.82rem; color:var(--text-muted-color);">Ages 5–8 · 20 min · ⭐ 20 stars</p>
+          <a href="services.html">Start Lesson →</a>
+        </div>
+        <div class="card">
+          <span class="card-icon">🎨</span>
+          <h3>Colour Theory</h3>
+          <p>Primary, secondary, and complementary colours — mix and create!</p>
+          <p style="font-size:0.82rem; color:var(--text-muted-color);">Ages 6–9 · 20 min · ⭐ 25 stars</p>
+          <a href="services.html">Start Lesson →</a>
+        </div>
+        <div class="card">
+          <span class="card-icon">🖼️</span>
+          <h3>Painting Fun</h3>
+          <p>Watercolours, fingerpainting, and pattern art for budding artists.</p>
+          <p style="font-size:0.82rem; color:var(--text-muted-color);">Ages 6–10 · 25 min · ⭐ 30 stars</p>
+          <a href="services.html">Start Lesson →</a>
+        </div>
+        <div class="card">
+          <span class="card-icon">✂️</span>
+          <h3>DIY Craft Projects</h3>
+          <p>Paper crafts, origami, and fun builds using household materials.</p>
+          <p style="font-size:0.82rem; color:var(--text-muted-color);">Ages 7–12 · 30 min · ⭐ 30 stars</p>
+          <a href="services.html">Start Lesson →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════ GEOGRAPHY ══════════════ -->
+  <section class="section" id="geography">
+    <div class="section-heading">
+      <h2><span style="color:#27AE60;">🌍 Geography</span></h2>
+      <p>Discover continents, countries, climates, and incredible world cultures!</p>
+    </div>
+    <div class="card-container">
+      <div class="card">
+        <span class="card-icon">🗺️</span>
+        <h3>Continents &amp; Oceans</h3>
+        <p>Learn the 7 continents and 5 oceans through maps and fun quizzes.</p>
+        <p style="font-size:0.82rem; color:var(--text-muted-color);">Ages 7–9 · 20 min · ⭐ 25 stars</p>
+        <a href="services.html">Start Lesson →</a>
+      </div>
+      <div class="card">
+        <span class="card-icon">🏙️</span>
+        <h3>Countries &amp; Capitals</h3>
+        <p>Match countries to their capitals with interactive map challenges.</p>
+        <p style="font-size:0.82rem; color:var(--text-muted-color);">Ages 9–12 · 25 min · ⭐ 30 stars</p>
+        <a href="services.html">Start Lesson →</a>
+      </div>
+      <div class="card">
+        <span class="card-icon">🌦️</span>
+        <h3>Weather &amp; Climate</h3>
+        <p>Seasons, climate zones, and weather patterns around the world.</p>
+        <p style="font-size:0.82rem; color:var(--text-muted-color);">Ages 8–11 · 20 min · ⭐ 28 stars</p>
+        <a href="services.html">Start Lesson →</a>
+      </div>
+      <div class="card">
+        <span class="card-icon">🏔️</span>
+        <h3>Landforms &amp; Nature</h3>
+        <p>Mountains, rivers, deserts, and rainforests — Earth's incredible features.</p>
+        <p style="font-size:0.82rem; color:var(--text-muted-color);">Ages 9–13 · 25 min · ⭐ 35 stars</p>
+        <a href="services.html">Start Lesson →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div style="background:linear-gradient(135deg,var(--brand-primary-color),var(--brand-accent-color)); padding:56px 36px; text-align:center;">
+    <h2 style="color:#fff; font-size:2rem;">Ready to Start Learning? 🌟</h2>
+    <p style="color:rgba(255,255,255,0.92); max-width:500px; margin:0 auto 28px;">Create your free account and unlock hundreds of lessons today!</p>
+    <a href="signup.html" class="link-button" style="background:#fff; color:var(--brand-primary-color); font-size:1.1rem; padding:14px 36px;">
+      Create Free Account 🚀
+    </a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div>
+        <h1>🌟 BrightMinds</h1>
+        <p>Making learning joyful for every child, everywhere. Fun lessons. Real results.</p>
+      </div>
+      <div>
+        <h2>Subjects</h2>
+        <a href="subjects.html#mathematics">Mathematics</a>
+        <a href="subjects.html#science">Science</a>
+        <a href="subjects.html#english">English</a>
+        <a href="subjects.html#art">Art &amp; Craft</a>
+        <a href="subjects.html#geography">Geography</a>
+      </div>
+      <div>
+        <h2>Account</h2>
+        <a href="login.html">Login</a>
+        <a href="signup.html">Sign Up</a>
+        <a href="dashboard.html">Dashboard</a>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <a href="#">About Us</a>
+        <a href="#">Blog</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 BrightMinds. All rights reserved. Made with ❤️ for curious kids.</p>
+    </div>
+  </footer>
+
+  <script src="../jsFile/jsFunctions.js"></script>
+</body>
+</html>
